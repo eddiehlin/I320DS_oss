@@ -5,3 +5,6 @@ Spring 2026 I320D Open Source Software class
 Hi this will be my first commit after creating this file!
 #2nd edit
 Hi I'm Eddie
+
+
+I'm writing stuff
